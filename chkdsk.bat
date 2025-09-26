@@ -1,0 +1,2 @@
+chkdsk /F 
+pause 
